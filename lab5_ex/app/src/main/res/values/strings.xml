@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">SimpleAlarms</string>
+    <string name="title_add_alarm">Add Alarm</string>
+    <string name="title_time">Time</string>
+    <string name="title_label">Label</string>
+    <string name="title_days">Days</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_back">Back</string>
+    <string name="action_add_alarm">Add alarm</string>
+    <string name="alarm_icon">Alarm icon</string>
+    <string name="alarm_switch">Enable or disable alarm</string>
+    <string name="hint_alarm_label">A New Alarm!</string>
+    <string name="default_alarm_label">Untitled alarm</string>
+    <string name="sample_alarm_time">3:04 PM</string>
+    <string name="sample_alarm_label">A New Alarm!</string>
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+    <string name="day_monday_short">M</string>
+    <string name="day_tuesday_short">Tu</string>
+    <string name="day_wednesday_short">W</string>
+    <string name="day_thursday_short">Th</string>
+    <string name="day_friday_short">F</string>
+    <string name="day_saturday_short">Sa</string>
+    <string name="day_sunday_short">Su</string>
+</resources>
